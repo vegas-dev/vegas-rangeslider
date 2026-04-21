@@ -1,0 +1,9 @@
+@mixin mix-vars($class, $properties, $prefix: vg) {
+	@each $key, $value in $properties {
+		@if($class == '') {
+			--#{$prefix}#{$key}: #{$value}
+		} @else {
+			--#{$prefix}#{$class}-#{$key}: #{$value}
+		}
+	}
+}

@@ -1,4 +1,3 @@
-import './app/scss/VGRangeSlide.scss';
-import listener from "./app/js/listener";
+import './app/scss/VGRangeSlider.scss';
 
-document.addEventListener("DOMContentLoaded", listener);
+export {default as VGRangeSlider } from './app/js/VGRangeSlider';

@@ -1,0 +1,14 @@
+@use "sass:meta";
+@use "sass:map";
+@use "utils";
+
+@use "./options" as options;
+$options: map.get(meta.module-variables("options"), "vg-range-slider");
+
+@use "./skins" as skins;
+$skins: map.get(meta.module-variables("skins"), "vg-range-slider-skins");
+
+.vg-range-slider {
+	@include utils.mix-vars('range-slider', $options);
+	@include utils.mix-vars('range-slider-skins', $skins);
+}
