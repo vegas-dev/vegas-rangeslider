@@ -11,7 +11,7 @@
     "autoprefixer": "^10.4.20",
     "postcss": "^8.4.47",
     "sass-embedded": "^1.80.4",
-    "vite": "^5.4.8"
+    "vite": "^6.4.6"
   },
   "dependencies": {
     "vgapp": "^1.1.6"

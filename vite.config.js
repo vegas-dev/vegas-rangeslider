@@ -26,6 +26,7 @@ export default defineConfig({
 		lib: {
 			entry: "./index.js",
 			name: getPackageNameCamelCase(),
+			cssFileName: "style",
 			formats,
 			fileName: format => fileName[format],
 		},
